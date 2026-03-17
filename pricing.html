@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing — Buffalo Realtors</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="page">
+        <article class="container">
+            <header>
+                <div class="brand-row">
+                    <div class="logo-badge"><img src="bufallo realtors.png" alt="Buffalo Realtors logo" class="logo-img"></div>
+                    <div>
+                        <p class="brand-name">Buffalo Realtors</p>
+                        <small>Service plans for every seller and buyer</small>
+                    </div>
+                </div>
+                <div class="nav-links text-transition text-transition-delay-1">
+                    <a href="index.html">Home</a>
+                    <a href="About.html">About</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <h1 class="text-transition text-transition-delay-1">Choose a plan that fits your move</h1>
+                <p class="text-transition text-transition-delay-2">Transparent rates and value-led options for selling faster or buying with confidence.</p>
+            </header>
+            <section class="content">
+                <div class="cards">
+                    <div class="card plan-card" data-plan="Basic">
+                        <h3>Basic</h3>
+                        <p>Perfect for first-time sellers who need expert listing support</p>
+                        <ul class="feature-list">
+                            <li>Pricing guidance</li>
+                            <li>MLS listing</li>
+                            <li>Open house support</li>
+                        </ul>
+                        <p><strong>KES 30,000</strong></p>
+                        <button class="action-plan" onclick="window.location.href='payments.html?plan=Basic&amount=30000'">Pay Basic</button>
+                    </div>
+                    <div class="card plan-card featured" data-plan="Standard">
+                        <h3>Standard</h3>
+                        <p>Our most popular plan for fast sales and premium exposure</p>
+                        <ul class="feature-list">
+                            <li>Premium photos</li>
+                            <li>Featured listing</li>
+                            <li>Agent consultation</li>
+                        </ul>
+                        <p><strong>KES 65,000</strong></p>
+                        <button class="action-plan" onclick="window.location.href='payments.html?plan=Standard&amount=65000'">Pay Standard</button>
+                    </div>
+                    <div class="card plan-card" data-plan="Premium">
+                        <h3>Premium</h3>
+                        <p>Full-service package with negotiation and closing support</p>
+                        <ul class="feature-list">
+                            <li>Dedicated agent</li>
+                            <li>Legal support</li>
+                            <li>Full marketing</li>
+                        </ul>
+                        <p><strong>KES 110,000</strong></p>
+                        <button class="action-plan" onclick="window.location.href='payments.html?plan=Premium&amount=110000'">Pay Premium</button>
+                    </div>
+                </div>
+                <div class="summary text-transition text-transition-delay-3">
+                    <strong>How it works</strong>
+                    <p>Select a plan to request a detailed consultation. Our team will reach out within 1 hour and tailor a strategy for your property.</p>
+                </div>
+            </section>
+            <footer class="footer">Need help choosing? <a href="contact.html" style="color:#047857; text-decoration:none;">Contact us</a> now.</footer>
+        </article>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

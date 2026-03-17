@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buffalo Realtors Website</title>
+                <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="page">
+        <article class="container">
+            <header>
+                <div class="brand-row">
+                    <div class="logo-badge"><img src="bufallo realtors.png" alt="Buffalo Realtors logo" class="logo-img"></div>
+                    <div>
+                        <p class="brand-name">Buffalo Realtors</p>
+                        <small>Your trusted local real estate experts</small>
+                    </div>
+                </div>
+                <div class="nav-links text-transition text-transition-delay-1">
+                    <a href="index.html">Home</a>
+                    <a href="About.html">About</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <h1 class="text-transition text-transition-delay-1">Buy, sell, or invest in Buffalo with confidence</h1>
+                <p class="typewriter text-transition text-transition-delay-2" id="typewriter-text"></p>
+                <div class="hero-actions text-transition text-transition-delay-3">
+                    <button id="learn-btn">Browse Properties</button>
+                    <button id="contact-btn">Talk to an Agent</button>
+                </div>
+            </header>
+            <section class="content">
+                <div class="summary text-transition text-transition-delay-2">
+                    <strong>What this website is:</strong>
+                    <p>This is a complete online presence for a Buffalo real estate business. It introduces local communities, showcases newly listed homes, highlights top agents, and helps customers connect quickly. The experience blends clean visuals, brand color accents, and subtle motion while keeping navigation simple and accessible.</p>
+                </div>
+                <div class="cards">
+                    <div class="card fade-in">
+                        <h3>Featured Listings</h3>
+                        <p>Explore the latest single-family homes, condos and investment properties with high-quality photos and key details.</p>
+                        <span class="callout">Instant lead capture</span>
+                        <button class="action-plan" onclick="window.location.href='pricing.html'">Get Leads</button>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>Local Neighborhood Guide</h3>
+                        <p>Discover schools, commute times, and lifestyle highlights for Elmwood, downtown, and suburban Buffalo communities.</p>
+                        <span class="callout">Trusted local data</span>
+                        <button class="action-plan" onclick="window.location.href='About.html'">View Data</button>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>Agent Support</h3>
+                        <p>Get matched with a specialist who knows your goal—buying, selling, or leasing—and get step-by-step support.</p>
+                        <span class="callout">Personalized service</span>
+                        <button class="action-plan" onclick="window.location.href='contact.html'">Book Support</button>
+                    </div>
+                </div>
+                <div class="card" style="margin-top:1rem; text-align:center; position: relative;">
+                    <h3>Real-time Market Stats</h3>
+                    <canvas id="marketChart" width="640" height="260" style="width:100%;max-width:100%;"></canvas>
+                    <div id="marketTooltip" class="graph-tooltip"></div>
+                    <p id="marketLabel" style="font-size:.9rem; color:#334155; margin-top:.35rem;">Updating every 2 seconds</p>
+                </div>
+                <div class="two-columns fade-in">
+                    <div class="card">
+                        <h3>Why Choose Us</h3>
+                        <ul class="feature-list">
+                            <li>Fast property alerts and scheduling</li>
+                            <li>Transparent pricing and negotiation guidance</li>
+                            <li>End-to-end support from listing to closing</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Client Promise</h3>
+                        <p>We focus on your goals, local market knowledge, and quick communication so you can move with confidence.</p>
+                    </div>
+                </div>
+            </section>
+            <footer class="footer">Designed for a modern Buffalo real estate brand. Easy navigation, clean visuals, and smooth transitions set your site apart.</footer>
+        </article>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
